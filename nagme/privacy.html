@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Nag Me! Privacy Policy</title>
+<style>
+  body { font-family: system-ui, sans-serif; line-height: 1.55; max-width: 42rem; margin: 0 auto; padding: 1rem 1.25rem 3rem; color: #1b1b1f; background: #fff; }
+  h1 { font-size: 1.6rem; }
+  h2 { font-size: 1.2rem; margin-top: 2rem; }
+  .meta { color: #555; }
+  .todo { background: #fff3c4; padding: 0 0.25rem; }
+  @media (prefers-color-scheme: dark) {
+    body { color: #e6e6ea; background: #121214; }
+    .meta { color: #aaa; }
+    .todo { background: #5a4a00; }
+    a { color: #9ec1ff; }
+  }
+</style>
+</head>
+<body>
+<h1>Nag Me! Privacy Policy</h1>
+<p class="meta">Developer: Dysfunctional Apps<br>
+Effective date: <span class="todo">[EFFECTIVE DATE]</span></p>
+
+<h2>What the app is</h2>
+<p>Nag Me! is a reminder app for Android. Its reminders keep nagging until you mark them done or delete them, and only when the rules you set allow it: time, date, place, device mode, and never while you sleep unless a reminder says otherwise.</p>
+
+<h2>The short version</h2>
+<ul>
+  <li>There is no account with us, and we run no servers.</li>
+  <li>There are no analytics, no advertising and no tracking.</li>
+  <li>Your reminders, places and settings are stored on your phone.</li>
+  <li>We, the developer, receive none of your data.</li>
+</ul>
+
+<h2>Location</h2>
+<p>If you add a place (for example "Home" or "Work") and use it in a reminder, the app asks for location access. It registers a geofence for each place with Android's location services, so the phone can tell the app when you arrive or leave. For this to work while the app is closed, Android needs location access "all the time" (background location); the app explains this before it asks. Location is used only for these arrive and leave checks and for place conditions. Whether you are inside each place is stored on the phone only. The app reads your current position once, when you choose to set a place from where you are. Your location is not sent to us. Android may occasionally remind you that an app uses background location.</p>
+
+<h2>Bluetooth and driving</h2>
+<p>If you use the driving mode, you choose which of your paired Bluetooth devices count as a car. The app stores the name and address of those devices on your phone and reads whether they are connected, so reminders can nag only while you drive (Android Auto being active also counts). This needs the Bluetooth (nearby devices) permission. Nothing leaves the phone.</p>
+
+<h2>Activity recognition and sleep</h2>
+<p>The app can use Android's Sleep API, which needs the activity recognition permission, only to tell whether you are asleep or awake so that nags stay quiet while you sleep. The result is kept on the phone and used only for that.</p>
+
+<h2>Do Not Disturb access</h2>
+<p>The app reads whether Do Not Disturb is on, so nags can be delivered quietly. If you switch on "Ring through Do Not Disturb" for a reminder, the app asks for Do Not Disturb access so that reminder can sound while Do Not Disturb is on. It does not change your Do Not Disturb settings.</p>
+
+<h2>Notifications, exact alarms and full-screen alarms</h2>
+<p>The app posts notifications, schedules exact alarms so nags arrive on time, restarts them after the phone reboots, and can show a full-screen alarm for reminders you set to escalate. These permissions are used only to nag you.</p>
+
+<h2>Place search and maps</h2>
+<p>When you search for a postcode or address while adding a place, the text you type is handled by Android's built-in Geocoder, which uses the geocoding service on your device (usually provided by Google). The place editor's map shows tiles from OpenStreetMap. Fetching tiles reveals the area you are viewing and your IP address to OpenStreetMap, under <a href="https://osmfoundation.org/wiki/Privacy_Policy">its privacy policy</a>.</p>
+
+<h2>Optional Google Drive sync</h2>
+<p>Sync is off by default. If you turn it on, you sign in with your Google account and the app keeps one file, <code>nag_me_sync.json</code>, in your own Google Drive app-data folder. This hidden folder can be read only by this app. The file holds your reminders, groups, places, cars and categories, with their status, so several phones can share them. It is sent over HTTPS directly between your phone and Google Drive; we never see it. Turning sync off stops it, and "Turn off sync" lets you also delete the copy in Google Drive. Google's handling of your Drive is covered by <a href="https://policies.google.com/privacy">Google's privacy policy</a>.</p>
+
+<h2>Backups</h2>
+<p>"Back up" in Settings writes a file containing your reminders and related data to a location you choose, and "Restore" reads one you pick. We never receive these files. Keep them as safe as any other personal file. Android's own automatic backup and device transfer are switched off for this app.</p>
+
+<h2>Purchases</h2>
+<p>The optional Pro upgrade is bought through Google Play, which handles payment. The app only learns from Google Play whether Pro has been purchased. We do not see your payment details.</p>
+
+<h2>Deleting your data</h2>
+<ul>
+  <li>Uninstall the app, or use Android Settings, Apps, Nag Me!, Storage, Clear storage. This removes everything the app stores on the phone.</li>
+  <li>If you used sync, first use Settings, Sync, Turn off sync, and choose to delete the cloud copy. You can also remove the app's data in your Google Account's Drive settings.</li>
+  <li>Backup files you saved are yours to delete.</li>
+</ul>
+
+<h2>Children</h2>
+<p>Nag Me! is not directed at children under 13, and we do not knowingly collect data from them.</p>
+
+<h2>Changes to this policy</h2>
+<p>If this policy changes, the new version will be published at this address with a new effective date.</p>
+
+<h2>Contact</h2>
+<p>Questions about this policy: <span class="todo">[SUPPORT EMAIL]</span></p>
+</body>
+</html>
